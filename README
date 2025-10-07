@@ -1,0 +1,8 @@
+This Program will NOT function on your system without Apache Kafka installed
+
+Additionally, the email notification portion of this project was set up using a temporary emailing service,
+so depending on when this program is tested, emails may not be sent
+
+I am now pushing this project to my github for resume use, but this project was initially completed around April 2025
+
+If you are interested in running this, run MasterMain.java, which will launch all the required kafka agents, as well as our driver program for the mock webstore
